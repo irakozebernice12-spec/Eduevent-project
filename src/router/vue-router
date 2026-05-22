@@ -1,0 +1,15 @@
+import { createRouter, createWebHistory } from "vue-router";
+import Home from "./views/Home.vue";
+import Events from "./views/Events.vue";
+import EventDetail from "./views/EventDetail.vue";
+
+const routes = [
+  { path: "/", component: Home },
+  { path: "/events", component: Events },
+  { path: "/event/:id", component: EventDetail }
+];
+
+export default createRouter({
+  history: createWebHistory(),
+  routes
+});
